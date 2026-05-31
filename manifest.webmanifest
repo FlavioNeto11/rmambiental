@@ -1,0 +1,15 @@
+{
+  "name": "RM Ambiental — Engenharia e Consultoria Ambiental",
+  "short_name": "RM Ambiental",
+  "description": "Soluções ambientais inteligentes: licenciamento, engenharia, consultoria, auditoria e gestão ambiental em todo o Brasil.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#06140f",
+  "theme_color": "#06140f",
+  "lang": "pt-BR",
+  "categories": ["business", "environment", "productivity"],
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
